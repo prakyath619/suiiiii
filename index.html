@@ -1,0 +1,243 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2575.7">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 12.0px Helvetica; min-height: 14.0px}
+  </style>
+</head>
+<body>
+<p class="p1">&lt;!doctype html&gt;</p>
+<p class="p1">&lt;html lang="en"&gt;</p>
+<p class="p1">&lt;head&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta charset="utf-8" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;meta name="viewport" content="width=device-width,initial-scale=1" /&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;title&gt;For You ❤️&lt;/title&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;style&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* Basic reset + font fallback */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>* { box-sizing: border-box; font-family: 'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>html,body { height:100%; margin:0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>body {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin: 0;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: linear-gradient(135deg, #ff758c, #ff7eb3);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>text-align: center;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>overflow-x: hidden;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>-webkit-font-smoothing:antialiased;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>section { min-height: 100vh; padding: 50px 20px; display: none; flex-direction: column; justify-content: center; align-items: center; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>section.active { display: flex; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>h1, h2 { margin: 0 0 15px 0; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>p { margin: 6px 0; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>margin-top: 20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>padding: 12px 26px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border-radius: 30px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>border: none;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>background: white;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>color: #ff4d6d;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 16px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>cursor: pointer;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>transition: transform 0.18s ease, opacity 0.18s;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.btn:hover { transform: scale(1.05); }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px,1fr)); gap: 12px; width: 90%; max-width: 900px; margin-top:12px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>.gallery img { width: 100%; border-radius: 12px; display:block; object-fit:cover; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.letter { background: rgba(255,255,255,0.12); padding: 25px; border-radius: 20px; max-width: 700px; line-height: 1.7; color: #fff; text-align:left; }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>.heart {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>position: fixed;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>bottom: -20px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>font-size: 22px;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>animation: floatUp 5s linear forwards;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>pointer-events: none;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@keyframes floatUp { to { transform: translateY(-120vh); opacity: 0; } }</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>/* small screens */</p>
+<p class="p1"><span class="Apple-converted-space">    </span>@media (max-width:600px){</p>
+<p class="p1"><span class="Apple-converted-space">      </span>h1{ font-size: 1.6rem; }</p>
+<p class="p1"><span class="Apple-converted-space">      </span>.btn{ padding:10px 18px; font-size:15px; }</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/style&gt;</p>
+<p class="p1">&lt;/head&gt;</p>
+<p class="p1">&lt;body&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- Background music (controls shown so user can play if autoplay blocked) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;audio id="music" loop preload="auto"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;source src="music/song.mp3" type="audio/mpeg"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>Your browser does not support the audio element.</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/audio&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- INTRO --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section class="active"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Hey ❤️&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h2&gt;I have something to tell you&lt;/h2&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Step 1 / 7&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="btn" onclick="next()"&gt;Okay 😌&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- QUIZ 1 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Quiz Time 😏&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;What’s my favorite thing about you? (had to make it more cheesy)&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Step 2 / 7&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="quiz(true)"&gt;BOOBS&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="quiz(false)"&gt;EYES (it's boobs) 🤪&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="quiz(false)"&gt;SMILE (trust me it's you boobs)&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p id="quizResult1" style="min-height:22px;margin-top:12px"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- QUIZ 2 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Another One 😎&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Who’s more obsessed with us?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Step 3 / 7&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="quiz(true)"&gt;Me&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="quiz(false)"&gt;You (uk it's me)&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="quiz(false)"&gt;Both equally (um I don't think so)&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p id="quizResult2" style="min-height:22px;margin-top:12px"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- QUIZ 3 --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Final Quiz — THE BIG DECIDER&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Which is my favourite club?&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Step 4 / 7&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="quiz(true)"&gt;BARCELONA&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="quiz(false)"&gt;Madrid&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="quiz(false)"&gt;MAN CITY&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p id="quizResult3" style="min-height:22px;margin-top:12px"&gt;&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- PHOTOS --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;All about YOUU&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Step 5 / 7&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="gallery"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Replace these images with your own files in /images/ --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;img src="images/photo1.jpg" alt="Photo 1"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;img src="images/photo2.jpg" alt="Photo 2"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;img src="images/photo3.jpg" alt="Photo 3"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="btn" onclick="startMusic(); next()"&gt;Keep Going 💌&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- LETTER --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Hope you like it&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div class="letter"&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;!-- Your letter (kept your original text; edit as needed) --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">        </span>Dear Richaa,&lt;br&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Ohh..Where should I start from?? okayy .&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Soo Lets goo from the BEGINNING of everything...&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>It all started with u coming into my life all of sudden out of the blue... I mean we talked in 6th and I think we were good friends and everything was all good and then.. 7th had smtg else planned.. I started liking youu out of nowhere.. it was such a nice feeling tbh and then I told Raksha abt and ofc thanush and vismay also and then Raksha told u some good things abt me and shit ( see my master planning to get you... so proud of myself😎) and then all those truth or dare games (omg those were some crazy days 😂) and they used to ask<span class="Apple-converted-space">  </span>"who is ur crush"questions and I used to say ur name always and then things happened and I knew u didn't like me.. so tbh I was like at least I tried( nah I felt sad..ofc I would ..I was a kid) and then covid happened and we didn't talk (so sadd🥲) and then 9th came.. and then I tried not to talk much (cause of all those things which happened ) I didn't want to make thing awkward but then SNAP.. we were friends again... and tbh I have always loved you since I got feelings on you in 7th... it just didn't go awayy... but I didn't want to tell u and make it more awkward but it was aways there.. and in 10th everything went well and then u told u were going to Saudi and I felt sad.. and I EVEN WROTE U A LETTER AND SENT IT (such a beautiful handwriting<span class="Apple-converted-space">  </span>btw) and then 11th and 12th.. Damnn that went fastt tbhh and uk I always wanted to tell you that I loved you but I kept procrastinating it cause I knew when I told you that and u would say no or smtg (cause u already did once..duhh) I knew I would not talk to you after that if u said no when I said that(cause idk I couldn't)... so I just wanted at least enjoy the friendship we had till the time I told and thennnn Youu told me u likedd... u literally don't know how happy that made me.. like after all these GOD gave me smtg that I wished for 🥺 and uk even from 6th Idk why I always wanted to be there for you and when u were sad and when u would scold me to let you be alone... I would be mad that u yelled at me but nevertheless I always used to come back in 10 mins 😭 and uk it's always been the same and then this long distance.. Ik it affects you if I don't text you properly and it would make u feel distant, ik the presence matters so muchh and uk its the same thing for me aswell .. I might get mad sometimes but just know it's all lovee.... uk I always feel if I was there with u and make sure u were fine and u give u all the lovee u deserve but this shitty long distance..but just know I really really loveee youu andd no-one could ever loveee you like I do( that's fax) and u genuinely matter to me and you mean the world to mee and I loveee lovee how u care abt people and worry abt them and I think that's your weakness aswell but let's not get into that... just know I would be there for you at every step in your life and I completelyy trust you and us.. &lt;br&gt;&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Love,&lt;br&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>Prakyath</p>
+<p class="p1"><span class="Apple-converted-space">        </span>&lt;!-- truncated for brevity in this preview; include full text here as you want --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;p style="margin-top:12px"&gt;Love,&lt;br&gt;Prakyath&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;button class="btn" onclick="next()"&gt;One Last Thing 😳&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;!-- VALENTINE QUESTION --&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;section&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;h1&gt;Will You Be My Valentine? 💘&lt;/h1&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;p&gt;Step 7 / 7&lt;/p&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" onclick="yes()"&gt;YES ❤️&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>&lt;button class="btn" id="noBtn"&gt;NO 💔&lt;/button&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>&lt;/div&gt;</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/section&gt;</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;script&gt;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>let current = 0;</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const sections = document.querySelectorAll("section");</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// quiz uses which buttons are considered "correct" by your markup (true/false passed in)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function quiz(correct) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// ensure current is within 1..3 for the quiz result ids mapping</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const resIds = ["quizResult1","quizResult2","quizResult3"];</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const idx = current - 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (idx &lt; 0 || idx &gt;= resIds.length) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const res = document.getElementById(resIds[idx]);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!res) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (correct) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>res.innerHTML = "Correct ❤️";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(next, 900);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>} else {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>res.innerHTML = "WRONG 😤 Try again!";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function next() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// hide current</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (sections[current]) sections[current].classList.remove("active");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>current++;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (current &gt;= sections.length) current = sections.length - 1;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (sections[current]) sections[current].classList.add("active");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>window.scrollTo({top:0,behavior:"smooth"});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function startMusic() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const audio = document.getElementById("music");</p>
+<p class="p1"><span class="Apple-converted-space">      </span>if (!audio) return;</p>
+<p class="p1"><span class="Apple-converted-space">      </span>audio.play().catch(() =&gt; {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>// autoplay blocked; user must press play — controls are visible</p>
+<p class="p1"><span class="Apple-converted-space">      </span>});</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>function yes() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>// pop hearts and show a confirmation</p>
+<p class="p1"><span class="Apple-converted-space">      </span>for (let i = 0; i &lt; 40; i++) {</p>
+<p class="p1"><span class="Apple-converted-space">        </span>const heart = document.createElement("div");</p>
+<p class="p1"><span class="Apple-converted-space">        </span>heart.className = "heart";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>heart.innerText = "❤️";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>heart.style.left = Math.random() * 100 + "vw";</p>
+<p class="p1"><span class="Apple-converted-space">        </span>document.body.appendChild(heart);</p>
+<p class="p1"><span class="Apple-converted-space">        </span>setTimeout(() =&gt; heart.remove(), 5200);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>}</p>
+<p class="p1"><span class="Apple-converted-space">      </span>startMusic();</p>
+<p class="p1"><span class="Apple-converted-space">      </span>setTimeout(() =&gt; alert("I love you ❤️"), 600);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// make the NO button playful (avoid running off-screen)</p>
+<p class="p1"><span class="Apple-converted-space">    </span>const noBtn = document.getElementById("noBtn");</p>
+<p class="p1"><span class="Apple-converted-space">    </span>function moveNoBtn() {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const vw = Math.max(document.documentElement.clientWidth || 0, window.innerWidth || 0);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const vh = Math.max(document.documentElement.clientHeight || 0, window.innerHeight || 0);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const left = Math.random() * Math.max(0, vw - 120);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>const top = (vh * 0.2) + Math.random() * Math.max(0, vh * 0.6);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.style.position = "absolute";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.style.left = left + "px";</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.style.top = top + "px";</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (noBtn) {</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.addEventListener("mouseover", moveNoBtn);</p>
+<p class="p1"><span class="Apple-converted-space">      </span>noBtn.addEventListener("touchstart", moveNoBtn);</p>
+<p class="p1"><span class="Apple-converted-space">    </span>}</p>
+<p class="p2"><br></p>
+<p class="p1"><span class="Apple-converted-space">    </span>// initialize: ensure first section shown</p>
+<p class="p1"><span class="Apple-converted-space">    </span>sections.forEach(s =&gt; s.classList.remove("active"));</p>
+<p class="p1"><span class="Apple-converted-space">    </span>if (sections[0]) sections[0].classList.add("active");</p>
+<p class="p1"><span class="Apple-converted-space">  </span>&lt;/script&gt;</p>
+<p class="p1">&lt;/body&gt;</p>
+<p class="p1">&lt;/html&gt;</p>
+</body>
+</html>
